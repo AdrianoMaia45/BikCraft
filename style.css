@@ -138,7 +138,7 @@ h1::after {
   right: -70px;
 }
 
-@media (max-width: 600px) {
+@media (min-width: 400px) {
   .conteudo, .vantagens-item {
     grid-template-columns: 1fr;
   }
