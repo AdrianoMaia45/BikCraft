@@ -144,7 +144,7 @@ h1::after {
 @media (min-width:100px) and (max-width: 1080px) {
 
 body, p, h1, a, .bike {
-  font-size: 24px;
+  font-size: 32px;
   max-width: 200%;
 }
 
