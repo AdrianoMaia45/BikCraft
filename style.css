@@ -186,9 +186,12 @@ body, p, h1, a, .bike {
   .botao, h1 {
     margin: auto;
   }
-  .vantagens-item {
-    margin-left: auto;
-  }
+.vantagens-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.3rem 0,625rem;
+  padding: 1.25rem;
+}
   h2{
     font-size: 2rem;
     word-break: break-all;
